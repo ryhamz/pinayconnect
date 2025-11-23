@@ -1,0 +1,21 @@
+# Node / Next
+node_modules/
+.next/
+.turbo/
+.pnpm-store/
+frontend/.env.local
+frontend/.env
+frontend/.env.local
+frontend/.env
+
+# Go
+backend/bin/
+backend/dist/
+backend/.env
+
+# OS/Editor
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/
